@@ -1,0 +1,43 @@
+body {
+    background-color: #b0c1d8;
+    font-family: Arial, sans-serif;
+}
+.product-card {
+    width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.477);
+    text-align: center;
+    border: 1px solid gray;
+}
+.product-card img {
+    width: 100%;
+}
+.product-card h1 {
+
+    color: darkblue;
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+.product-card p {
+
+    color: gray;
+
+    font-size: 16px;
+
+    line-height: 25px;
+
+    text-align: justify;
+}
+.product-card h2 {
+
+    color: green;
+
+    font-size: 28px;
+
+    font-weight: bold;
+}
